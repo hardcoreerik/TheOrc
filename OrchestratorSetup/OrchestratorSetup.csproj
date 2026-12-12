@@ -49,7 +49,7 @@
     <PackageReference Include="Avalonia.Themes.Fluent" Version="12.0.4" />
     <PackageReference Include="Avalonia.Fonts.Inter" Version="12.0.4" />
     <!-- System.Text.Json is inbox in .NET 10 but kept explicit for IDE Intellisense -->
-    <PackageReference Include="System.Text.Json"  Version="10.0.8" NoWarn="NU1510" />
+    <PackageReference Include="System.Text.Json"  Version="10.0.16" NoWarn="NU1510" />
     <!-- WMI managed API (Windows-only at runtime) — required for Win32_VideoController and
          ComputerSystem queries. References fine under plain net10.0; HardwareDetector.Detect
          gates the actual calls behind a runtime OperatingSystem.IsWindows() check (see that
